@@ -1,0 +1,7 @@
+order_ref,customer_phone,customer_email,claim_type,items,amount,status,date
+CX-1079,+919454615679,vikram.nair80@example.com,refund,PIL-SQ-SER-30:1,599.0,refunded,2026-12-17
+CX-1082,+917586629619,pooja.das63@example.com,missing,PIL-SPF-50:1,0,replaced,2026-11-11
+CX-1083,+917586629619,pooja.das63@example.com,missing,PIL-RM-OIL-200:1,0,replaced,2026-12-06
+CX-1085,+918721264647,isha.reddy39@example.com,missing,PIL-RD-LIP-10:1,0,replaced,2026-10-22
+CX-1086,+918721264647,isha.reddy39@example.com,missing,PIL-AL-GEL-150:1,0,replaced,2026-12-01
+CX-1101,+919836403761,sahil.nair67@example.com,refund,PIL-VC-CRM-50:1,499.0,refunded,2026-12-19
